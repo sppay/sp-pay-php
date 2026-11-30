@@ -22,7 +22,7 @@
         "phpunit/phpunit": "11.5.58",
         "friendsofphp/php-cs-fixer": "3.95.32",
         "spatie/ray": "1.48.1",
-        "vlucas/phpdotenv": "5.8.0"
+        "vlucas/phpdotenv": "5.8.1"
     },
     "autoload": {
         "psr-4": {
